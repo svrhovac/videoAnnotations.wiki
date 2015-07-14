@@ -1,1 +1,1 @@
-All abourt client side.
+All about client side.
