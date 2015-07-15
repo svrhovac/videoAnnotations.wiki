@@ -7,10 +7,11 @@
 
 ##Getting list of videos
 * ```GET: /videos```
-This returns  all videos
+This returns  all videos without the path/source
 * ```GET: /videos?skip=number of videos to skip&limit=number of videos to return```
 Here skip and limit parameters are positive integer or zero in which case it's same as without parameters.
-
+*  ```GET: /videos/:id ```
+Finds and returns one video from the database by _id
 Example of response:
 ```
 [
