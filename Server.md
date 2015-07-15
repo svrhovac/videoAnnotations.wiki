@@ -1,6 +1,6 @@
 #Database
 
-Initial database created for demo purposes on 14th of July. Changes will be made.
+* Initial database created for demo purposes on 14th of July. Changes will be made.
 
 #Services
 
