@@ -6,9 +6,9 @@
 #Services
 
 ##Getting list of videos
-* GET: /videos
+* ```GET: /videos```
 This returns  all videos
-* GET: /videos?skip=number of videos to skip&limit=number of videos to return
+* ```GET: /videos?skip=number of videos to skip&limit=number of videos to return```
 Here skip and limit parameters are positive integer or zero in which case it's same as without parameters.
 
 Example of response:
