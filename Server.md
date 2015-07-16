@@ -12,8 +12,8 @@ This returns  all videos without the path/source
 Here skip and limit parameters are positive integer or zero in which case it's same as without parameters.
 *  ```GET: /videos/:id ```
 Finds and returns one video from the database by _id
-Example of response:
 ```
+Example of response:
 [
 {
    "_id":"55a50e8f8a9463a1b4f84f88",
