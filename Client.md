@@ -26,7 +26,7 @@
 `$scope.annoList = []`List of annotations from annotationService  
 **methods:**  
 `openAnnotation(id)`Opens editAnnotationView and sends ID as a `$routeParam`  
-`addAnnotation()`Opens editAnnotationView and sends -1 as a `$routeParam`  
+`addAnnotation()`Pauses video, opens editAnnotationView and sends -1 as a `$routeParam`  
 ## `editAnnotationController`
 **field:**  
 `$scope.annoID`Gets annoID from the selected annotation in annotationView  
