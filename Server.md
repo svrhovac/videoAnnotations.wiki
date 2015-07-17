@@ -76,5 +76,5 @@ startTime and endTime are in seconds, and tags are javascript array consisting o
 * ```PUT: /annotation/:videoId/edit/:annotationId```
 Put parametars are text, startTime, endTime, tags, as with adding new annotation. But but some parameters can be excluded in which case they won't be changed.
 
-##Deleteing annotation
+##Deleting annotation
 * ```DELETE: /annotation/:videoId/delete/:annotationId```
