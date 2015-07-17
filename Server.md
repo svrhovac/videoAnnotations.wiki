@@ -71,10 +71,12 @@ Finds and returns one video from the database by _id
 Post parametars are text, startTime, endTime, tags.Example:
 ``` text=Diplomski&startTime=5&endTime=10&tags=["55a77aee8a9463a1b4f84f8f", "55a77aee8a9463a1b4f84f8e"] ```
 startTime and endTime are in seconds, and tags are javascript array consisting of tag ids.
+A new annotation will be returned.
 
 ##Editing annotation
 * ```PUT: /annotation/:videoId/edit/:annotationId```
 Put parametars are text, startTime, endTime, tags, **as with adding new** annotation. But but some parameters can be excluded in which case they won't be changed.
+Edited annotation will be returned.
 
 ##Deleting annotation
 * ```DELETE: /annotation/:videoId/delete/:annotationId```
