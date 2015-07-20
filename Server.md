@@ -3,6 +3,7 @@
 * Initial database created for demo purposes on 14th of July. Changes will be made.
 * Currently, in our initial database we have video collection, which contains the following document fields : _id, title, description, duration, author and path.
 * Added another collection Tag(_id, name) in the second sprint.
+* Instruction for using database on localhost: mongorestore --drop -d video_annotations <directory-of-dumped-backup> . Change in mongodb.js databaseUrl to 'mongodb://127.0.0.1:27017/video_annotations';
                             
 #Services
 
