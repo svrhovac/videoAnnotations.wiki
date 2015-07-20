@@ -80,4 +80,4 @@ Put parametars are text, startTime, endTime, tags, **as with adding new** annota
 Edited annotation will be returned.
 
 ##Deleting annotation
-* ```DELETE: /annotation/:videoId/delete/:annotationId```
+* ```DELETE: /annotation/:videoId/remove/:annotationId```
