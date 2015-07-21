@@ -82,3 +82,7 @@ Edited annotation will be returned.
 
 ##Deleting annotation
 * ```DELETE: /annotation/:videoId/remove/:annotationId```
+
+##Getting owner video statistic
+* ```GET: /owner/:videoId```
+Server returns json object:  "numberOfAnnotation":number,"countView":number,"lastViewDate":date
