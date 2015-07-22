@@ -86,3 +86,7 @@ Edited annotation will be returned.
 ##Getting owner video statistic
 * ```GET: /owners/:videoId```
 Server returns json object:  "numberOfAnnotation":number,"countView":number,"lastViewDate":date
+
+##Get tag list
+*```GET: /tags```
+Returns the list of tags.
