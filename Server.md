@@ -91,7 +91,11 @@ Server returns json object:  "numberOfAnnotation":number,"countView":number,"las
 *```GET: /tags```
 Returns the list of tags.
 
-#Register new user
+##Register new user
 *```POST: /register```
 Post parameters are : email and password. Example : email=test@test.com&password=test. 
 If the email is incorrect server will notify with error, and if password is left empty user will also get a notification. 
+
+##Search for videos and annotations
+*```GET: /searchvideos```
+Get query parameters are : text, skip and limit, while skip and limit are optional. The service return the array of videos, where each video has one or both of following properties: videoMatches and annotationsMatches. If property exist it's set to true.  Example of get service: /searchvideos?text=example&skip=1&limit=5.
