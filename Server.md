@@ -90,3 +90,8 @@ Server returns json object:  "numberOfAnnotation":number,"countView":number,"las
 ##Get tag list
 *```GET: /tags```
 Returns the list of tags.
+
+#Register new user
+*```POST: /register```
+Post parameters are : email and password. Example : email=test@test.com&password=test. 
+If the email is incorrect server will notify with error, and if password is left empty user will also get a notification. 
