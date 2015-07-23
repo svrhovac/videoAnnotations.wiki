@@ -7,7 +7,7 @@
 5. `footer img` - border-bottom and border-radius set to 0px;
 6. `.navbar` - width, height, text-align, background-color,position, bottom, left;
 7. `.navbar` - width, height; <br>
-###shadowz - custom css for a list of videos displayed on mainView
+**shadowz - custom css for a list of videos displayed on mainView**
 8. `.shadowz` - padding, background-color, border-top, margin-top;
 9. `..shadowz ul` - list-style set to none;
 10. `.shadowz a` - color changed to black;
