@@ -105,3 +105,8 @@ Get query parameters are : text, skip and limit, while skip and limit are option
 Post parameters are: email and password. Example: email=test@test.com&password=test.
 If log in has been successful server will reply with: {status: "success", message: "User successfully logged in"};
 if the email or password are incorrect server will replay with: {status: "error", meassage: "User not found"}; if the user is not active server will reply with: {status: "error", message: "Users email is not verified"}; if the email or password field is left blank server will reply with one of the messages: "Email is mandatory", "Password is mandatory".
+
+##Check if user consent is required to set cookies and track user data (Cookie Low in EU contries)
+*```GET: /userconsentrequired```
+Will return true if user consent is required to set cookies (user from which computer request is sent is in EU).
+Otherwise, returns false.
