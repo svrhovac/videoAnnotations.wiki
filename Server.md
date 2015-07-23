@@ -94,7 +94,7 @@ Returns the list of tags.
 ##Register new user
 *```POST: /register```
 Post parameters are : email and password. Example : email=test@test.com&password=test. 
-If the email is incorrect server will notify with error, and if password is left empty user will also get a notification. 
+If the email is incorrect or its not entered server will notify with message: "Email is mandatory"; and if password is left empty server will reply with: "Password is mandatory"; if user with that email already exists server will reply with: {status: "Error", message: "User with that email already exists"}; if user successfully entered correct data server will reply with: {status: "success", message: "Mail confirmation sent"};
 
 ##Search for videos and annotations
 *```GET: /searchvideos```
